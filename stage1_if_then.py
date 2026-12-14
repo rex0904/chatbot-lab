@@ -50,6 +50,6 @@ while True:
 # Why does the bot say "Hello!"?  (Hint: what does `"hi" in "this"` give you?)
 # Write your guess here:
 #
-# The bot says "Hello!" because "hi" is contained inside the word "this".
+# The bot says "Hello!" because the phrase "hi" is contained inside the word "this".
 #
 # We will fix this properly in Stage 2 by breaking the sentence into WORDS.
