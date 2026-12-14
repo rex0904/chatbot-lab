@@ -9,7 +9,7 @@ Quit it:  type  bye
 
 from safety import check_safety   
 
-BOT_NAME = "Dr. Byte"   # TODO 1: give your bot a name
+BOT_NAME = "Pixel"   # TODO 1: give your bot a name
 
 print(f"{BOT_NAME}: Hello. Tell me what is on your mind. (type 'bye' to leave)")
 
